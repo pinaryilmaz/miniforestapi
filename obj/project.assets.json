@@ -2740,19 +2740,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\gozde\\.nuget\\packages\\": {}
+    "/Users/pinar/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\gozde\\OneDrive\\Masaüstü\\MiniForestApi\\MiniForestApi.csproj",
+      "projectUniqueName": "/Users/pinar/Desktop/MiniForestApi/MiniForestApi.csproj",
       "projectName": "MiniForestApi",
-      "projectPath": "C:\\Users\\gozde\\OneDrive\\Masaüstü\\MiniForestApi\\MiniForestApi.csproj",
-      "packagesPath": "C:\\Users\\gozde\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\gozde\\OneDrive\\Masaüstü\\MiniForestApi\\obj\\",
+      "projectPath": "/Users/pinar/Desktop/MiniForestApi/MiniForestApi.csproj",
+      "packagesPath": "/Users/pinar/.nuget/packages/",
+      "outputPath": "/Users/pinar/Desktop/MiniForestApi/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\gozde\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/Users/pinar/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -2776,7 +2776,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net9.0": {
@@ -2816,6 +2816,20 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[9.0.11, 9.0.11]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.osx-arm64",
+            "version": "[9.0.11, 9.0.11]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[9.0.11, 9.0.11]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.AspNetCore.App": {
             "privateAssets": "none"
@@ -2824,7 +2838,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
